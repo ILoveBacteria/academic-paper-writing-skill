@@ -3,7 +3,7 @@ description: Write and evaluate concise academic-paper abstracts using
   the BPMRC structure (Background, Purpose, Methodology, Results, and
   Conclusion). Use this skill when drafting, revising, or checking an
   abstract for an academic paper.
-name: abstract-writing
+name: academic-abstract-writing
 ---
 
 # Academic Abstract Writing
